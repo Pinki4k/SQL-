@@ -1,0 +1,7 @@
+# Nunca subir backups ni archivos de base de datos (contienen datos reales de asistencia)
+*.bak
+*.mdf
+*.ldf
+*.ndf
+# Credenciales
+*.env
